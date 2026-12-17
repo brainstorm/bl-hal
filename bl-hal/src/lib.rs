@@ -13,6 +13,7 @@ pub mod cache;
 pub mod auadc;
 pub mod audac;
 pub mod ble;
+pub mod boot;
 #[cfg(feature = "ble-hci")]
 pub mod ble_hci;
 pub mod cks;
